@@ -26,15 +26,6 @@ ynh_config_add_phpfpm
 ynh_config_add_nginx
 
 #=================================================
-# UPDATE AMPACHE WITH COMPOSER
-#=================================================
-ynh_script_progression "Upgrading $app with Composer..."
-
-ynh_composer_exec install --no-dev
-
-ynh_composer_exec config discard-changes true
-
-#=================================================
 # UPDATE A CONFIG FILE
 #=================================================
 ynh_script_progression "Updating configuration..."
